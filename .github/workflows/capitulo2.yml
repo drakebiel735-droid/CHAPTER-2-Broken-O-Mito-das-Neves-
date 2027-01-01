@@ -1,4 +1,4 @@
-name: APK Capitulo 2
+name: APK Capitulo 2 V2 Update
 on:
   push:
   workflow_dispatch:
