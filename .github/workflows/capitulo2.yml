@@ -10,6 +10,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Montar APK
         run: |
+          ls -l
+          sha256sum -c <<'FIM'
+          3250355f833b83209fc93ded3584aa50d3195b23ffc43ab9ba079dc91af9fd65  parte00
+          63614eae7c139b565ca66c6ed72839ac9463db612d59ee23eafe22541490a4e3  parte01
+          67e5621829488fb68ec97de3837f27ce48fa7f54ac310aaf175a0890230c338c  parte02
+          FIM
           cat parte00 parte01 parte02 > mito-das-neves-2.apk
           echo "07516561a4cfba57188a1369f635997ef629737972b323c0584c4dce9d6a5209  mito-das-neves-2.apk" | sha256sum -c
       - uses: actions/upload-artifact@v4
