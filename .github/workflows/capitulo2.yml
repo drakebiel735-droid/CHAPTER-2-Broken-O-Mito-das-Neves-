@@ -11,7 +11,7 @@ jobs:
       - name: Montar APK
         run: |
           cat parte00 parte01 parte02 > mito-das-neves-2.apk
-          echo "eb975dc674a22953da3a1467219b85c72acf3adcc2491d826d9c7a19a5e1aba5  mito-das-neves-2.apk" | sha256sum -c
+          echo "07516561a4cfba57188a1369f635997ef629737972b323c0584c4dce9d6a5209  mito-das-neves-2.apk" | sha256sum -c
       - uses: actions/upload-artifact@v4
         with:
           name: mito-das-neves-2
