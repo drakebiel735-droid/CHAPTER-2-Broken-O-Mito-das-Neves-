@@ -1,4 +1,5 @@
-name: APK Capitulo 2 
+name: Atualizacao v27 - Capitulo 2
+run-name: Atualizacao v27 do Capitulo 2
 on:
   push:
   workflow_dispatch:
